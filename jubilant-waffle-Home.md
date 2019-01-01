@@ -6,4 +6,5 @@ Syrup is a CI automation solution based on Jenkins, and pre-built projects for W
 
 
 _Q. Why 'Waffles'?_
+
 _A. Because 'French Toast' was already taken_
