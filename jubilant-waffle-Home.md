@@ -5,5 +5,5 @@ Waffles is a framework for developer operations common to many software platform
 Syrup is a CI automation solution based on Jenkins, and pre-built projects for Waffles
 
 
-__Q. Why 'Waffles'?
+_Q. Why 'Waffles'?_
 _A. Because 'French Toast' was already taken_
